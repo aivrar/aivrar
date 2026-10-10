@@ -6,6 +6,14 @@ I build **portable, zero-install AI tools and apps for Windows**: extract a fold
 
 ---
 
+### Support my work
+
+I'm an independent maintainer with no company or funding. If these free, MIT-licensed tools save you time, you can [**sponsor me on GitHub**](https://github.com/sponsors/aivrar). Sponsorship goes to GPU time, testing machines and the AI coding subscriptions that keep these projects maintained. Thank you!
+
+**Supporters:** be the first. Supporters who opt in get their name listed here.
+
+---
+
 ### Featured projects
 
 | Project | What it does |
