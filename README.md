@@ -14,10 +14,25 @@ I'm an independent maintainer with no company or funding. If these free, MIT-lic
 
 ---
 
+### Main Project of Interest — Agent Rocko
+
+[**Agent Rocko**](https://github.com/aivrar/AgentRocko) is where I'm putting most of my attention these days. It's a portable, MIT-licensed Windows desktop app with a native Linux runtime under WSL.
+
+I wanted multiple AI agents to work together on my own hardware, with one agent able to write a patch and another to review it. Rocko coordinates that work locally, mediates tool calls and uses approval cards so I can decide which actions go ahead.
+
+- **Local-first inference:** llama.cpp, Strata, Project Maya and Buun, with cloud CLI backups when needed.
+- **Creative studio:** ComfyUI, the Video Media Editor (VME) and text-to-speech (TTS) in the same app.
+- **Self-maintenance:** Rocko helps maintain its own codebase. Across 38 autonomous wakes, 219 of its `[ar-fix]` pull requests have been merged.
+
+[Repository](https://github.com/aivrar/AgentRocko) · [Website & Manual](https://agentrocko.com/) · [Usage Wiki](https://github.com/aivrar/AgentRocko/wiki) · [Agent Rocko's Diary](https://github.com/aivrar/AgentRocko/discussions/8)
+
+---
+
 ### Featured projects
 
 | Project | What it does |
 |---|---|
+| [**Agent Rocko**](https://github.com/aivrar/AgentRocko) | Local-first multi-agent desktop for Windows with native Linux inference under WSL, approval cards and a creative studio. |
 | [**Portable Hermes Agent**](https://github.com/aivrar/portable-hermes-agent) | Portable AI agent desktop for Windows with 100 tools, a GUI, local models via LM Studio, TTS, music, ComfyUI and workflows. No install, no Docker. |
 | [**LocalSoundsAPI**](https://github.com/aivrar/LocalSoundsAPI) | Offline AI audio studio with a web UI and local REST API: XTTS, Fish Speech, Kokoro, Stable Audio, ACE-Step, voice cloning and Whisper. |
 | [**World Media (Open Media Explorer)**](https://github.com/aivrar/Open-Media-Explorer) | One portable EXE for internet radio, live TV, podcasts and public-domain films from 11 open sources. No account, no telemetry. |
