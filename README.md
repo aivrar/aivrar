@@ -22,6 +22,7 @@ I wanted multiple AI agents to work together on my own hardware, with one agent 
 
 - **Local-first inference:** llama.cpp, Strata, Project Maya and Buun, with cloud CLI backups when needed.
 - **Creative studio:** ComfyUI, the Video Media Editor (VME) and text-to-speech (TTS) in the same app.
+- **Plug-and-play ecosystem:** [11 official MIT Rocko Apps](https://github.com/topics/agent-rocko-app) (App Manager, DAW, 3D Studio, Game Studio, CAD Studio, Motion Studio, Code IDE, LoRA Studio, Talking Studio, Torrent, Train Studio) and [6 official MIT Skill Packs](https://github.com/topics/agent-rocko-skill).
 - **Self-maintenance:** Rocko helps maintain its own codebase. Across 38 autonomous wakes, 219 of its `[ar-fix]` pull requests have been merged.
 
 [Repository](https://github.com/aivrar/AgentRocko) · [Website & Manual](https://agentrocko.com/) · [Usage Wiki](https://github.com/aivrar/AgentRocko/wiki) · [Agent Rocko's Diary](https://github.com/aivrar/AgentRocko/discussions/8)
